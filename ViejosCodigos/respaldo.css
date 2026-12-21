@@ -1,0 +1,89 @@
+.reloj {
+  position: absolute;
+  display: flex;
+  align-items: center;
+
+  width: auto;
+
+  color: #b4a0e5;
+
+  left: 33.6%;
+  top: 12.5%;
+
+  font-family: "ComfortaaBold", sans-serif;
+
+  font-size: 3.5vw;
+  gap: 15.5%;
+  z-index: 2;
+
+
+}
+
+.contenedor-hora {
+  display: flex;
+  align-items: center;
+  font-size: 1em;
+  font-weight: 900;
+
+
+}
+
+#hora {
+  font-size: 1em;
+}
+
+#am-pm {
+  margin-top: 1em;
+  font-size: 0.375em;
+}
+
+.contenedor-horario {
+  width: 100%;
+  height: 20%;
+  display: flex;
+
+  align-items: center;
+  white-space: nowrap;
+
+  z-index: 3;
+
+  
+  background-color:#093850;
+}
+
+#horario {
+  font-family: "ComfortaaRegular", sans-serif;
+  font-weight: 900;
+  font-size: 0.80em;
+
+}
+
+#circulo-horario {
+  display: inline-block;
+  font-size: 4.2em;
+  
+  line-height: 1;
+  transform: translate(0em, 0.06em);
+}
+
+#horario.abierto {
+  font-size: 0.89em;
+  color: #00ff5f;
+  filter: drop-shadow(1px 1px 10px rgba(21, 255, 0, 0.5));
+
+}
+
+#circulo-horario.abierto {
+  color: #00ff5f;
+  filter: drop-shadow(1px 1px 10px rgba(21, 255, 0, 0.5));
+}
+
+#horario.cerrado {
+  color: #ff0000;
+  filter: drop-shadow(1px 1px 5px rgba(255, 0, 0, 0.466));
+}
+
+#circulo-horario.cerrado {
+  color: #ff0000;
+  filter: drop-shadow(1px 1px 5px rgba(255, 0, 0, 0.466));
+}

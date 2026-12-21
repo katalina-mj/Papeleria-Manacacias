@@ -1,0 +1,563 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+
+@font-face {
+  font-family: "ComfortaaRegular";
+  src: url("./Fuente/Comfortaa-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ComfortaaBold";
+  src: url("./Fuente/Comfortaa-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ComfortaaLight";
+  src: url("./Fuente/Comfortaa-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+
+/* SECCION INICIO */
+
+#inicio {
+    position: relative;
+    width: 100%;
+    
+}
+
+/* Modificador Fondo */
+
+.contenedor-fondo {
+    width: 100%;
+    
+}
+
+.fondo {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-bottom-left-radius:4vw;
+    border-bottom-right-radius:4vw;
+
+    box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.6);
+    
+}
+
+.contenedor-inicio {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+
+    z-index: 1;
+}
+
+.logo-cutting {
+    position: absolute;
+    width: 7.8%;
+    left: 10.7%;
+    top: 14.5%;
+}
+
+h1 {
+    position: absolute;
+    color: #b4a0e5;
+
+    top: 14%;
+    left: 20.7%;
+
+    font-size: clamp(13px, 2vw, 48px);
+    font-family: "Comfortaalight", sans-serif;
+    font-style: light;
+}
+
+#manacacias-titulo {
+    display: block;
+    
+    font-size: clamp(20px, 4vw, 50px);
+    margin-top: -0.8vw;
+
+    font-family: "ComfortaaRegular", sans-serif;
+    font-style: bold;
+
+}
+
+/* Modificador Reloj */
+
+.reloj {
+    position: absolute;
+    display: flex;
+    align-items: center;
+
+    color: #b4a0e5;
+
+    top: 29%;
+    left: 31%;
+    
+    font-family: "ComfortaaBold", sans-serif;
+    
+    font-size: 4vw;
+    gap: 13%;
+}
+
+.contenedor-hora {
+    display: flex;
+    align-items: center;
+    font-size: 1em;
+    font-weight: 900;
+    
+}
+
+#hora {
+    font-size: 1em;
+}
+
+#am-pm {
+    margin-top: 1em;
+    font-size: 0.375em;
+}
+
+.contenedor-horario {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    
+}
+
+#horario {
+    font-family: "ComfortaaRegular", sans-serif;
+    font-weight: 900;
+    font-size: 0.90em;
+    color: #ff0000;
+    
+    
+}
+#horario.abierto {
+    font-size: 0.89em;
+    color: #00ff5f;
+
+}
+
+#circulo-horario {
+    display: inline-block;
+    font-size: 4.5em;
+
+    line-height: 1;
+    transform: translate(0em, 0.05em);
+    
+    color: #ff0000;
+}
+
+#circulo-horario.abierto {
+    color: #00ff5f;
+}
+
+/* Modificador Navegador */
+
+nav {
+    position: absolute;
+    top: 56%;
+    left: 50%;
+    transform: translateX(-63.5%);
+    
+    font-family: "ComfortaaRegular", sans-serif;
+    
+    display: flex;
+    align-items: center;
+    gap: 1.5vw;
+
+    
+}
+nav a {
+    background-color: rgb(255, 255, 255);
+    color: #ff3880;
+    text-decoration: none;
+    font-size: clamp(15px, 2vw, 20px);
+    font-weight: 600;
+
+    padding: 5%;
+    border-radius: 5vw;
+    box-shadow: 0px 10px 20px 0px rgba(0, 0, 0, 0.6);
+}
+
+/* Modificador Nav-Lupa */
+
+.boton-lupa-inicio a {
+    width: clamp(20px, 7vw, 60px);
+    height: clamp(20px, 7vw, 60px);
+    background-color: #ff3880;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0;
+}
+
+/* Círculo de la lupa */
+
+#lupa-inicio {
+    width: 40%;
+    height: 40%;
+    left: -1px;
+    top: -2px;
+    border: 2px solid white;
+    border-radius: 50%;
+    position: relative;
+}
+
+/* Mango de la lupa */
+#lupa-inicio::after {
+    content: "";
+    position: absolute;
+
+    width: 9px;
+    height: 2px;
+    background-color: white;
+
+    right: -7px;
+    bottom: -3px;
+
+    transform: rotate(45deg);
+    border-radius: 2px;
+}
+
+
+/* SECCION BUSCADOR */
+
+#buscar {
+  width: 100%;
+  padding: 20px 10% 10px 10%;
+  
+  
+}
+
+
+/* Buscador */
+
+.buscador {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  height: 55px;
+  overflow: visible;
+
+  margin-top: 3%;
+  border: 2px solid #cbd4dd;
+  border-radius: 30px;
+  
+  background: #ffffff;
+}
+
+.buscador button {
+  width: 70px;
+  height: 70px;
+  margin: -2px 0 -2px -2px;
+  border: none;
+  border-radius: 50%;
+  background: #ff2878;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.lupa {
+  transform: translate(-2px, -2px);
+  width: 22px;
+  height: 22px;
+  border: 2px solid white;
+  border-radius: 50%;
+  position: relative;
+}
+
+.lupa::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 2px;
+  background: white;
+  right: -7px;
+  bottom: -4px;
+  transform: rotate(48deg);
+  border-radius: 7px;
+}
+
+.buscador input {
+  font-family: "ComfortaaRegular", sans-serif;
+  
+  flex: 1;
+  min-width: 0;
+  height:100%;
+  padding: 0 30px;
+  border: none;
+  outline: none;
+  
+  background: transparent;
+  font-size: 15px;
+
+}
+
+.buscador input::placeholder {
+  color: #aaa6a6;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* ESTADO DE BÚSQUEDA */
+
+
+#estado {
+  margin: 18px 4px;
+  display: flex;
+  width: 100%;
+  
+  color: #777777;
+  font-family: "ComfortaaLight", sans-serif;
+  font-size: 12px;
+}
+
+
+
+/* TARJETA DEL PRODUCTO */
+
+.producto {
+  width: 100%;
+  margin: 20px 0 12px;
+  padding: 22px 24px 20px;
+  border: 1px solid #cbd4dd;
+  border-radius: 20px;
+  background: #ffffff;
+  z-index: 1;
+}
+
+/* NOMBRE Y PRECIO EN LA MISMA FILA */
+
+.producto-encabezado {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.producto h2 {
+  flex: 1;
+  min-width: 0;
+  margin: 3px 0 0;
+  color: #050505;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+/* PRECIO */
+
+.precio {
+  flex-shrink: 0;
+  margin: 0;
+  color: #592d96;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+/* CATEGORÍA Y MARCA */
+
+.producto > p:not(.precio) {
+  margin: 0;
+  color: #111111;
+  font-family: "ComfortaaLight", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.producto > p > strong {
+  font-family: "ComfortaaRegular", sans-serif;
+  font-weight: 700;
+}
+
+/* DISPONIBILIDAD */
+
+.disponible,
+.agotado {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 13px;
+  padding: 7px 19px 8px;
+  border-radius: 30px;
+  color: #ffffff;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.disponible {
+  background: #00c36a;
+}
+
+.agotado {
+  background: #e53935;
+}
+
+
+/* PRECIO POR UNIDAD: ETIQUETA DEBAJO */
+
+.producto-encabezado .precio {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 0;
+  margin: 0;
+  color: #592d96;
+  font-family: "ComfortaaBold", sans-serif;
+  font-size: 29px;
+  font-weight: 700;
+  line-height: 1.05;
+  white-space: nowrap;
+}
+
+.precio-valor {
+  display: block;
+}
+
+.etiqueta-unidad {
+  display: block;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.15;
+}
+
+/* PRECIO POR PAQUETE */
+
+.producto > p.precio-paquete {
+  margin: 12px 0 4px;
+  color: #592d96;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.3;
+  z-index: 1;
+}
+
+.valor-paquete {
+  font-size: inherit;
+}
+
+.etiqueta-paquete {
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* AVISO: SOLO VENTA POR UNIDAD */
+
+.producto > p.solo-unidad {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin: 14px 0 5px;
+  color: #592d96;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.icono-informacion {
+  flex-shrink: 0;
+  font-family: "ComfortaaRegular", sans-serif;
+  font-size: 22px;
+  font-weight: 400;
+  -webkit-text-stroke: 0.9px currentColor;
+  line-height: 1;
+}
+
+/* TARJETA DEL PRODUCTO */
+
+
+/* IMAGEN DEL PRODUCTO */
+
+.producto {
+  position: relative;
+  overflow: hidden;
+  background: #ffffff;
+  z-index: 1;
+}
+
+.imagen-producto {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 160px;
+  height: auto;
+  object-fit: contain;
+  object-position: right bottom;
+  background: transparent;
+  z-index: 0;
+}
+
+.opcione-flotantes {
+  width: 100%;
+}
+#logo-adres {
+  width: 20%;
+}
+#logo-procuraduria{
+  width: 20%;
+}
+
+
+
+.opcione-flotantes {
+    width: 30%;
+}
+
+#logo-policia {
+    width: 20%;
+}
+
+.caja-contacto {
+    width: 20%;
+}
+
+#logo-whatsapp {
+    width: 20%;
+}
+
+#ubicar {
+    width: 20%;
+}
+
+#icono-ubicar {
+    width: 20%;
+}
+
+footer {
+    width: 20%;
+}

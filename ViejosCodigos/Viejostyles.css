@@ -1,0 +1,145 @@
+*{
+    box-sizing: border-box;
+}
+
+@font-face {
+  font-family: "AntipastoRegular";
+  src: url("Tipografia/Antipasto-Pro-Regular-trial.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AntipastoBold";
+  src: url("Tipografia/Antipasto-Pro-ExtraBold-trial.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "AntipastoLight";
+  src: url("Tipografia/Antipasto-Pro-ExtraLight-trial.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+/* Estilo de inicio */
+
+.portada {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+
+    box-shadow: 0px 20px 30px 0px rgba(0, 0, 0, 0.6);
+}
+
+.contenedor-fondo {
+    width: 100%;
+    height: auto;
+    overflow: hidden;
+}
+
+.fondo {
+    display: block;
+    width: 100%;
+    height: auto;
+
+}
+
+/* Cuando la ventana sea más estrecha */
+
+@media (max-width: 1328px) {
+
+    .contenedor-fondo {
+        height: 754px;
+    }
+
+    .fondo {
+        position: absolute;
+        top: 0;
+        left: 50%;
+
+        width: 1328px;
+        height: 754px;
+
+        max-width: none;
+
+        transform: translateX(-50%);
+    
+}
+}
+
+
+header {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(5px, 1vw, 10px);
+    padding: clamp(8px, 1.5vw, 20px);
+    flex-wrap: wrap;
+}
+nav a{
+    color: #ff2e77;
+    text-decoration: none;
+    
+    font-family: "AntipastoBold", sans-serif;
+    font-size: clamp(12px, 1.5vw, 18px);
+
+    background-color: #ffffff;
+    padding: clamp(6px, 1vw, 12px)
+             clamp(10px, 1.5vw, 20px);
+
+    border-radius: 30px;
+
+    width: clamp(90px, 11vw, 140px);
+    text-align: center;
+
+    flex-shrink: 0;
+}
+
+/* Titulo Principal */
+
+.inicio {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color:aliceblue;
+    width: 90%;
+
+}
+.inicio h1 {
+
+    font-family: "AntipastoRegular", sans-serif;
+    font-size: 48px;
+    margin: 0;
+
+}
+
+.manacacias-titulo {
+    font-family: "AntipastoBold", sans-serif;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* Estilo del buscador */

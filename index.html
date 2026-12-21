@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papeleria Manacacias</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="Iconos/Logo-Nav1.svg" id="logo-chrome">
+
+</head>
+
+<body>
+
+  <div id="pantalla-carga">
+    <div class="contenedor-carga">
+
+
+      <img src="Iconos/Texto-Carga2.svg" alt="Texto de carga: Calle 13D #10-65" class="texto-carga">
+
+
+      <img src="Iconos/Logo-Carga.svg" alt="Logo pantalla de carga" class="logo-carga">
+
+    </div>
+  </div>
+
+  <!--Portada-->
+
+  <div class="contenedor-primeravista">
+
+    <section id="inicio">
+
+      <!--Contenedor-->
+
+      <div class="contenedor-fondo">
+
+        <img src="Imagenes/Inicio/TexCutting-PadComputador_CuttingPad-Compu.svg" alt="Imagen de portada" class="fondo">
+
+      </div>
+
+      <div class="contenedor-inicio">
+
+
+        <div class="imagenes-inicio">
+
+          <img src="Imagenes/Inicio/ClipGrande2.png" alt="Clip de metal" id="clip">
+
+          <img src="Imagenes/Inicio/EsferoAzulInicio.png" alt="Esferos azul" id="esfero">
+
+          <img src="Imagenes/Inicio/TijerasRojaInicio2.png" alt="Tijeras rojas" id="tijeras">
+
+          <img src="Imagenes/Inicio/PeganteInicio.png" alt="Pegante en barra" id="pegante">
+
+          <img src="Imagenes/Inicio/BisturiInicio1.png" alt="Bisturi verde" id="bisturi">
+
+          <img src="Imagenes/Inicio/SacapuntasInicio.png" alt="Sacapuntas" id="sacapuntas">
+
+          <img src="Imagenes/Inicio/LapizInicio.png" alt="Lapiz" id="lapiz">
+
+          <img src="Imagenes/Inicio/BorradorInicio.png" alt="Borrador" id="borrador">
+
+          <img src="Imagenes/Inicio/SharpieInicio2.png" alt="Marcador" id="sharpie">
+
+        </div>
+
+        <div>
+
+          <img src="Iconos/LogoCutting1-SVG.svg" alt="Imagen del logo" class="logo-cutting">
+
+          <h1>Papelería
+            <span id="manacacias-titulo">manacacías</spa>
+          </h1>
+
+        </div>
+
+        <header></header>
+
+      </div>
+
+    </section>
+
+    <!--Navegación-->
+
+    <div class="contenedor-navegador">
+
+      <nav>
+
+        <a href="#copias">Copias</a>
+        <a href="#ubicar">Ubicanos</a>
+        <a href="#contacto">Contactanos</a>
+
+      </nav>
+
+      <div class="contenedor-lupaCelular">
+        <a href="#buscar" class="lupa-celular" aria-label="Buscar"></a>
+      </div>
+
+    </div>
+
+
+    <!--Reloj Sección-->
+
+    <section class="reloj">
+
+      <div class="contenedor-hora">
+
+        <span id="hora" aria-live="off">00:00</span>
+        <span id="am-pm">am</span>
+
+      </div>
+      <div class="contenedor-horario">
+
+        <span id="horario">Cerrado</span>
+        <span id="circulo-horario">&bull;</span>
+
+      </div>
+
+    </section>
+
+
+    <!--Bucador Sección-->
+
+    <section id="buscar">
+
+      <div class="contenedor-libretas">
+
+        <img src="Imagenes/Inicio/LibretaGrande-Compu-04.svg" id="libreta-busqueda">
+
+        <div class="libreta-respuestas">
+
+          <form id="formulario-busqueda" class="buscador">
+
+            <button type="submit" aria-label="Buscar">
+              <span class="lupa"></span>
+
+            </button>
+
+            <input type="search" id="busqueda" aria-label="Buscar productos por nombre, marca o categoría"
+              placeholder="¿Qué estás buscando?" autocomplete="off">
+
+          </form>
+
+          <p id="estado" aria-live="polite">
+            Conectando con el catálogo...
+          </p>
+
+          <div class="resultados" aria-live="polite"></div>
+
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+
+  <main>
+
+    <div class="venta-fisica">
+      <div class="contenedor-ventaLugar">Puerto Gaitan-Meta</div>
+
+      <div class="contenedor-venta">
+
+        <h2 id="texto-venta">
+          Solo venta en tienda física.
+        </h2>
+
+        <a href="#ubicar">
+          <img src="Iconos/TiendaSVG.svg" alt="Icono de tienda" id="icono-tienda">
+
+        </a>
+
+      </div>
+
+
+    </div>
+
+    <section class="botones-catalogo">
+
+      <a href="https://flamingo-pw36rg.my.canva.site/manacacias-papeleria/papel" aria-label="Boton catalogo"
+        target="_blank" rel="noopener noreferrer" id="catalogo-boton">
+
+        <img src="Iconos/OjoBoton.svg" alt="Imagen ojo" id="ojo-icono">
+        Ver catalogo
+      </a>
+
+      <a href="https://flamingo-pw36rg.my.canva.site/manacacias-papeleria/ndice" aria-label="Boton catalogo"
+        target="_blank" rel="noopener noreferrer" id="indice-boton">
+
+        <img src="Iconos/IndiceBoton.svg" alt="Indice boton" id="indice-icono">
+        Ver indice
+      </a>
+
+    </section>
+
+    <section class="novedades"></section>
+
+    <!--Copias Sección -->
+
+    <section id="copias">
+
+      <div class="contenedor-esquina">
+        <img src="Imagenes/BordeHoja1.svg" alt="" id="esquina-hoja">
+
+      </div>
+
+      <div class="contenedor-copiasTexto">
+
+        <div class="opcion-papeles">
+
+          Papel fotográfico
+          <span class="separador-circulo">&bull;</span>
+          Cartulina
+          <span class="separador-circulo">&bull;</span>
+          Papel texturizado
+
+        </div>
+
+        <div class="contenedor-columnas">
+
+          <div class="columna1-copias">
+
+            <h2 class="texto-encabezado">
+              <span id="texto-copias">Copias &</span>
+              <span id="texto-impre">IMPRE</span>
+              <span id="texto-siones">SIONES</span>
+            </h2>
+
+
+            <div class="contenedor-impresora">
+
+              <div class="contenedor-luz"></div>
+              <img src="Imagenes/Impresora-Semitono.png" alt="Imagen impresora" id="impresora">
+
+            </div>
+
+          </div>
+
+
+          <div class="columna2-copias">
+
+            <div class="tinta-laser">
+
+              Laser
+              <span id="separador-barra-inicio">|</span>
+
+              Tinta
+
+            </div>
+
+            <a href="https://wa.me/573204364860?text=Hola%2C%20necesito%20una%20impresi%C3%B3n." target="_blank"
+              rel="noopener noreferrer" class="boton-imprimir">Quiero imprimir</a>
+
+
+            <div class="tambien">
+
+              <span id="circulo-tambien">&bull;</span>
+              También sacamos:
+
+            </div>
+
+            <div class="contenedor-lineaFlotante">
+
+              <svg class="linea-flotante" viewBox="0 0 20 70">
+
+                <path d="M 10 10 V 65 " stroke="#850a35" stroke-width="0.8" stroke-linecap="round" fill="none" />
+
+              </svg>
+
+            </div>
+
+            <div class="opciones-flotantes">
+
+
+              <div class="opcion-flotante1">
+
+                <span class="circulo-flotante1">&bull;</span>
+
+                <div class="contenedor-adres">
+
+                  <img src="Imagenes/Logo-Adres.jpg" alt="Logo del adres" id="logo-adres">
+                  <span id="texto-adres">Adres o fosiga</span>
+
+                </div>
+
+              </div>
+
+              <div class="opcion-flotante2">
+
+                <span class="circulo-flotante2">&bull;</span>
+
+                <div class="contenedor-procura">
+
+                  <img src="Imagenes/Logo-Procuraduria.jpg" alt="Logo de la Procuraduria" id="logo-procuraduria">
+                  <span id="texto-procuraduria">Antecedente procuraduria<span>
+
+                </div>
+
+              </div>
+
+              <div class="opcion-flotante3">
+
+                <span class="circulo-flotante3">&bull;</span>
+
+                <div class="contenedor-policia">
+
+                  <img src="Imagenes/Logo-Policia.png" alt="Logo de la Policia Nacional" id="logo-policia">
+                  <span id="texto-policia">Antecedente judiciales</span>
+
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!--Ubicacion Sección -->
+
+    <section id="ubicar">
+
+
+      <div class="columna1-ubica">
+
+        <div class="contenedor-iconoytexto">
+
+          <img src="Iconos/Icono-Ubicacion1.svg" alt="Logo de ubicación" id="icono-ubicar">
+
+          <div class="titulo-ubicar">
+
+            <span id="tamaño-ubicanos">Ubicanos</span>
+            <span id="tamaño-manacacias">MANACACÍAS</span>
+
+          </div>
+
+        </div>
+
+        <p id="tamaño-direccion">Calle 13D #10-65</p>
+
+        <p id="descripcion-ubicacion">Casa esquinera al respaldo del Colegio Jorge Eliecer Gaitán, al lado de la
+          frutería
+          Fruttisebi.
+
+        </p>
+
+      </div>
+
+      <div class="columna2-ubica">
+
+        <iframe class="mapa-link"
+          src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d295.70573298496373!2d-72.08393264008288!3d4.3117172631509595!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1ses-419!2sco!4v1793379566465!5m2!1ses-419!2sco"
+          loading="lazy" allowfullscreen="" title="Nuestra ubicación" target="_blank" rel="noopener noreferrer">
+
+        </iframe>
+
+      </div>
+
+    </section>
+
+
+    <!--Contacto Sección -->
+
+    <section id="contacto">
+
+
+      <div class="contenedor-contacto">
+
+        <a href="https://wa.me/573204364860" target="_blank" rel="noopener noreferrer" class="link-whatsapp">
+
+          <img src="Iconos/Logo-WhatsApp.svg" alt="Logo de la papeleria" id="logo-whatsapp">
+
+          <div class="caja-flotante">
+
+            <p id="texto-comunicate">Comunicate a nuestro</p>
+
+            <div class="whatsapp">
+
+              <img src="Iconos/Cadena-Link-Verde.svg" alt="Icono de cadena en verde" id="cadena-whatsapp">
+              <span id="texto-whatsapp">WhatsApp</span>
+
+            </div>
+
+          </div>
+
+        </a>
+
+      </div>
+
+      <div class="mas-informacion">
+
+        <img src="Imagenes/Texto-Mas2.svg" alt="Imagen de mas informació">
+
+      </div>
+
+    </section>
+
+
+    <footer>
+
+      <div class="contenedor-papel">
+
+        <img src="Imagenes/BordePapel-Roto5.svg" id="papel-roto">
+      </div>
+
+      <div class="contenedor-columnasFooter">
+
+        <div class="columna1-footer">
+
+          <div class="contenedor-iconombre">
+
+            <img src="Iconos/LogoPapeleria-Footer.svg" alt="Logo papeleria" id="logo-footer">
+
+            <div class="nombre-footer">
+
+              <div id="papeleria-footer">Papelería</div>
+
+              <div id="manacacias-footer">manacacías</div>
+
+              <div id="direccion-footer">Puerto Gaitan</div>
+
+            </div>
+
+          </div>
+
+          <p id="descripcion-footer">Variedad de productos, impresiones y más.</p>
+
+          <div id="links-redes">
+
+
+
+            <img src="Iconos/Facebook-Logo2.svg" alt="link a Facebook" id="facebook-logo">
+
+            <a href="https://wa.me/573204364860" target="_blank" rel="noopener noreferrer" id="whatsapp-logo">
+
+              <img src="Iconos/WhatsApp-Logo1.svg" alt="link a WhatsApp">
+            </a>
+
+
+          </div>
+        </div>
+
+        <div class="productos-servicios">
+          <h3 id="texto-productos">Productos y servicios</h3>
+          <p id="productos-footer">Oficina</p>
+          <p id="productos-footer">Escolar</p>
+          <p id="productos-footer">Arte</p>
+          <p id="productos-footer">Copias e impresiones</p>
+          <p id="productos-footer">Sublimación</p>
+
+        </div>
+
+        <div class="horario-footer">
+
+          <h3 id="texto-horariorfooter">Horarios</h3>
+          <p>
+            <span id="dias-horario">Lunes a Viernes:</span>
+            7am a 8pm
+          </p>
+          <p>
+            <span id="dias-horario">Sabados:</span>
+            8am a 6pm
+          </p>
+
+        </div>
+
+        
+      </div>
+      <div class="creditos-autor">
+
+        <div id="tamaño-hecha">Pagina hecha por</div>
+        <div id="tamaño-nombre-autor">Katalina Jimenez</div>
+
+        <div class="whatsapp-footer">
+
+          <a href="https://wa.me/573204364860" target="_blank" rel="noopener noreferrer" id="whatsapp-link">
+            <img src="Iconos/Cadena-Link-Gris.svg" alt="Icono de cadena en gris" id="cadena-gris">
+
+            WhatsApp</a>
+
+        </div>
+
+      </div>
+
+    </footer>
+
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/xlsx/dist/xlsx.full.min.js"></script>
+  <script src="scipt.js"></script>
+
+</body>
+
+</html>
