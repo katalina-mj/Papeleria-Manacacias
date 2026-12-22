@@ -2399,13 +2399,13 @@ footer {
   }
 
 
-  .venta-fisica {
+   .venta-fisica {
     display: block;
     width: 100%;
 
     align-items: center;
     justify-content: center;
-    gap: 15px;
+    gap: 0;
 
     padding: 55% 0 5% 0;
 
@@ -2413,20 +2413,20 @@ footer {
 
   #texto-venta {
     font-family: "ComfortaaLight", sans-serif;
-    font-size: 4.5vw;
+    font-size: 4vw;
     color: #b2b2b2;
     margin: 0;
   }
 
   .contenedor-ventaLugar {
-    font-size: 3vw;
+    font-size: 2vw;
     color: #b2b2b2;
 
     text-align: center;
   }
 
   #icono-tienda {
-    width: 8vw;
+    width: 7vw;
     display: block;
   }
 
