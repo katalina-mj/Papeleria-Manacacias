@@ -504,7 +504,7 @@ function actualizarEnlaces() {
 
         // ENLACES PARA CELULAR
         catalogo.href = "https://flamingo-pw36rg.my.canva.site/manacacias-catalogo-cel/papeles";
-        indice.href = "https://flamingo-pw36rg.my.canva.site/manacacias-catalogo-cel;
+        indice.href = "https://flamingo-pw36rg.my.canva.site/manacacias-catalogo-cel";
 
     } else {
 
