@@ -375,14 +375,14 @@ if (producto.stock === null || producto.stock < 0) {
 
 } else if (producto.stock > 0) {
 
-    stock.src = "Imagenes/Inicio/Disponible1.svg";
+    stock.src = "Imagenes/Inicio/Disponible2.svg";
     stock.alt = "Disponible";
 
     stock.className = "disponible";
 
 } else {
 
-    stock.src = "Imagenes/Inicio/Agotado1.svg";
+    stock.src = "Imagenes/Inicio/Agotado2.svg";
     stock.alt = "Agotado";
 
     stock.className = "agotado";
