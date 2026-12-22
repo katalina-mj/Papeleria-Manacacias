@@ -503,8 +503,8 @@ function actualizarEnlaces() {
     if (esMovil) {
 
         // ENLACES PARA CELULAR
-        catalogo.href = "https://flamingo-pw36rg.my.canva.site/papeles";
-        indice.href = "https://flamingo-pw36rg.my.canva.site/";
+        catalogo.href = "https://flamingo-pw36rg.my.canva.site/manacacias-catalogo-cel/papeles";
+        indice.href = "https://flamingo-pw36rg.my.canva.site/manacacias-catalogo-cel;
 
     } else {
 
