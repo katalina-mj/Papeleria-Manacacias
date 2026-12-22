@@ -329,6 +329,7 @@ h1 {
 }
 
 #horario.cerrado {
+  font-size: 0.80em;
   color: #ff0000;
   filter: drop-shadow(1px 1px 5px rgba(255, 0, 0, 0.466));
 }
