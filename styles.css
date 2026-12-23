@@ -2898,7 +2898,7 @@ footer {
   }
 
 
-  footer {
+ footer {
     width: 100%;
 
     display: block;
@@ -2962,26 +2962,26 @@ footer {
   }
 
   #papeleria-footer {
-    font-size: 3vw;
+    font-size: 0.6rem;
     line-height: 0.9;
 
   }
 
   #manacacias-footer {
-    font-size: 5.5vw;
+    font-size: 1.2rem;
     line-height: 1;
     font-weight: 900;
   }
 
   #direccion-footer {
-    font-size: 4vw;
+    font-size: 0.8rem;
     font-family: "ComfortaaLight", sans-serif;
   }
 
-    #descripcion-footer {
+  #descripcion-footer {
     margin-top: 8%;
 
-    font-size: 0.7rem;
+    font-size: 0.6rem;
   }
 
   #links-redes {
@@ -2989,18 +2989,17 @@ footer {
 
     width: 100%;
 
-    gap: 8%;
+    gap: 5%;
     margin-top: 5%;
   }
 
   #whatsapp-logo {
-    width: 25%;
+    width: 18%;
   }
 
   #facebook-logo {
-    width: 25%;
+    width: 18%;
   }
-
   .productos-servicios {
     font-size: 0.6rem;
     line-height: 1.5;
